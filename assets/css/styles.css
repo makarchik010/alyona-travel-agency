@@ -459,3 +459,56 @@ body{font-size:16px}
   .steps h3 { font-size:15px; }
   .steps p { font-size:12px; }
 }
+
+/* Final mobile typography and overflow corrections */
+@media (max-width:680px) {
+  :root { --sans:"Lato",Arial,sans-serif; --serif:"Lato",Arial,sans-serif; }
+  html,body { width:100%; max-width:100%; overflow-x:hidden; }
+  body { font-family:"Lato",Arial,sans-serif; }
+  h1,h2,h3,.destination-card h3,.steps h3,.selection-quote,
+  .offer-content h3,.tour-search__intro h2 {
+    font-family:"Lato",Arial,sans-serif !important;
+    font-style:normal;
+    letter-spacing:-.035em;
+  }
+  h1 em,h2 em,.intro h2 em,.section-heading h2 em,
+  .how h2 em,.selection h2 em,.closing h2 em,
+  .tour-search__intro h2 em {
+    display:block;
+    font-family:"Lato",Arial,sans-serif !important;
+    font-style:italic;
+    font-weight:400;
+    letter-spacing:-.035em;
+    color:#9c8a68;
+  }
+  .hero h1 { font-size:clamp(39px,10vw,48px); line-height:1.08; max-width:100%; }
+  .intro h2,.section-heading h2,.how h2,.selection h2,.closing h2,
+  .tour-search__intro h2 {
+    width:100%; max-width:100%;
+    font-size:clamp(31px,8.2vw,38px) !important;
+    line-height:1.14 !important;
+    overflow-wrap:break-word;
+  }
+  .section-heading { min-width:0; }
+  .section-heading>div { min-width:0; width:100%; }
+  .section-heading h2 em { margin-top:2px; }
+  .tour-search__intro { min-width:0; width:100%; }
+  .tour-search__intro h2 em { display:block; }
+  .tour-search__widget { min-width:0; width:100%; }
+  .tour-search__top strong { font-size:13px; letter-spacing:0; }
+  .tour-search__hint { font-size:13px; }
+  .destination-card { min-width:0; }
+  .destination-card__body { min-width:0; }
+  .offer-content h3 { font-size:30px !important; line-height:1.12; }
+  .offer-content p { font-size:15px; }
+  .steps p { font-size:14px; }
+  .steps h3 { font-size:17px; }
+  .section-kicker { font-size:11px; }
+  .intro__content p,.form-intro,.closing>p { font-size:15px; line-height:1.55; }
+  .footer-credit { font-family:"Lato",Arial,sans-serif; font-size:9px; letter-spacing:.1em; }
+}
+@media (max-width:380px) {
+  .intro h2,.section-heading h2,.how h2,.selection h2,.closing h2,
+  .tour-search__intro h2 { font-size:30px !important; }
+  .hero h1 { font-size:38px; }
+}
