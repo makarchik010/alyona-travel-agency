@@ -8,3 +8,131 @@
 
 .footer-credit{min-height:58px;display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px 22px;background:var(--paper);color:#99968b;font-size:9px;font-weight:500;letter-spacing:.24em;text-align:center;transition:color .2s}.footer-credit span{color:var(--gold);font-size:13px;transition:transform .2s}.footer-credit:hover{color:#55594e}.footer-credit:hover span{transform:translate(2px,-2px)}
 @media(max-width:680px){.footer-credit{min-height:54px;padding:10px 16px 20px;font-size:8px;letter-spacing:.19em}}
+
+
+/* Visual refinement: editorial, restrained and readable */
+:root{--serif:Georgia,"Times New Roman",serif;--sans:"Lato",Arial,sans-serif;--ink:#242720;--muted:#66685f;--gold:#ad9569}
+body{font-family:var(--sans);font-size:16px}
+.announcement{display:none}
+.header{height:92px;padding-inline:6%;background:rgba(248,246,241,.97)}
+.brand__text strong{font-size:12px;letter-spacing:.12em}
+.brand__text small{font-size:9px;letter-spacing:.12em}
+.nav{gap:36px;font-size:14px}
+.header-cta{font-size:14px;font-weight:600;padding:13px 0;border-bottom-width:2px}
+.hero{min-height:calc(100svh - 92px);padding:0 7%;display:flex;align-items:center;gap:0;background:#343a32}
+.hero__visual{position:absolute;inset:0;min-height:0;z-index:0}
+.hero-photo{position:absolute;inset:0;height:100%;right:0}
+.hero-photo img{object-position:center 52%}
+.hero-photo__shade{background:linear-gradient(90deg,rgba(19,25,21,.76) 0%,rgba(19,25,21,.54) 42%,rgba(19,25,21,.12) 100%),linear-gradient(0deg,rgba(19,25,21,.24),transparent 48%)}
+.hero__copy{position:relative;z-index:2;width:min(680px,58%);padding:0;color:#fff}
+h1{font-family:var(--sans);font-size:clamp(58px,7vw,100px);font-weight:600;line-height:1.02;letter-spacing:-.045em;margin:0 0 28px}
+h1 em{color:#e4d4b4;font-style:normal;font-weight:400}
+.hero__lead{max-width:560px;color:rgba(255,255,255,.88);font-size:20px;line-height:1.65}
+.hero__actions{margin-top:36px}
+.button{font-size:15px;font-weight:600;letter-spacing:0;padding:20px 27px;gap:34px}
+.button--dark{background:#f2eee5;color:#292d27}
+.button--dark span{color:#9a8054}
+.button--dark:hover{background:#fff;color:#292d27}
+.photo-caption,.floating-stamp,.hero-index,.hero-bottom{display:none}
+.section-pad{padding:112px 8%}
+.section-kicker{font-size:12px;letter-spacing:.12em;color:#817b6d}
+h2{font-family:var(--sans);font-weight:600;letter-spacing:-.035em}
+.intro{background:#eeebe4}
+.intro__content{margin-top:28px;gap:8%}
+.intro h2,.section-heading h2,.how h2,.selection h2,.closing h2{font-size:clamp(40px,4.4vw,62px);font-family:var(--sans);font-weight:500;letter-spacing:-.04em}
+.intro h2 em,.section-heading h2 em,.how h2 em,.selection h2 em,.closing h2 em{font-family:Georgia,serif;font-style:italic;font-weight:400}
+.intro__content p{font-size:17px;line-height:1.8;color:#606158}
+.under-link{font-size:14px;font-weight:600;padding-bottom:11px}
+.section-heading{margin-bottom:46px}
+.section-heading>p,.how-heading p{font-size:15px;line-height:1.7;color:#74746c}
+.map-panel{background:#efede7;min-height:420px;padding:26px 30px 20px}
+.map-topline,.map-legend{font-size:11px;letter-spacing:.08em}
+.world-map{margin-top:18px}
+.world-map g:first-of-type{fill:#d4cbbb;stroke:#aaa18f;stroke-width:1.6}
+.map-pin{fill:#a98b55}
+.destination-card{background:#eeebe4}
+.destination-card__image{height:220px}
+.destination-card__body{padding:25px 27px}
+.destination-card h3{font-family:var(--sans);font-size:36px;font-weight:600}
+.destination-card p{font-size:15px;line-height:1.7;min-height:72px}
+.chip{font-size:13px;padding:11px 18px}
+.tour-search{grid-template-columns:.82fr 1.18fr;padding-top:96px;padding-bottom:96px;gap:7%;background:#eeebe4}
+.tour-search__intro h2{font-family:var(--sans);font-size:clamp(38px,4vw,56px);font-weight:500;letter-spacing:-.04em}
+.tour-search__intro p{font-size:16px;line-height:1.75;max-width:420px}
+.tour-search__widget{background:#f7f5ef;border:1px solid #d4cdbf;padding:32px}
+.tour-search__top{padding-bottom:22px}
+.tour-search__top strong{font-size:14px;letter-spacing:.08em}
+.tour-search__top small{font-size:12px;letter-spacing:.04em;color:#77776e}
+.tour-search__placeholder{min-height:155px;display:grid;place-items:center;margin-top:22px;border:1px dashed #b9ad98;background:#f0ede5;color:#777164;font-size:17px}
+.tour-search__hint{font-size:13px;line-height:1.6}
+.offers{background:#e9e5dc}
+.offer-grid{grid-template-columns:1fr 1fr;gap:22px}
+.offer-card,.offer-card--large{height:480px}
+.offer-content{left:38px;right:38px;bottom:38px}
+.offer-content h3{font-family:var(--sans);font-size:clamp(34px,3.5vw,48px);font-weight:500;line-height:1.12}
+.offer-content p{font-size:15px;line-height:1.65}
+.light-link{font-size:14px;font-weight:600}
+.how-heading{margin:25px 0 48px}
+.steps article{gap:17px;padding:25px 24px 0 0}
+.steps article>span{font-family:var(--sans);font-size:16px}
+.steps h3{font-family:var(--sans);font-size:22px;font-weight:600}
+.steps p{font-size:14px;line-height:1.7;max-width:220px}
+.selection{grid-template-columns:.9fr 1fr;gap:8%}
+.selection-photo{height:640px}
+.selection h2{font-family:var(--sans);font-weight:500}
+.form-intro{font-size:15px;line-height:1.7}
+.request-form{gap:19px}
+.request-form label{font-size:13px;letter-spacing:0}
+.request-form input,.request-form select,.request-form textarea{font-size:15px;padding:13px 0}
+.form-disclaimer{font-size:11px}
+.form-status{font-size:13px}
+.closing{padding-top:100px;padding-bottom:78px}
+.closing h2{font-family:var(--sans);font-size:clamp(42px,5vw,68px);font-weight:500}
+.closing>p{font-size:15px}
+.closing__meta{font-size:11px;letter-spacing:.08em}
+.footer{min-height:104px;display:grid;grid-template-columns:1fr auto 1fr;gap:24px;padding:22px 6%;font-size:12px}
+.footer .brand{justify-self:start}
+.footer>span{justify-self:center;white-space:nowrap}
+.footer-policy{justify-self:end;font-size:12px}
+.brand--footer .brand__text strong{font-size:11px}
+.brand--footer .brand__text small{font-size:9px}
+.footer-credit{min-height:64px;padding:16px 20px 22px;font-size:10px;letter-spacing:.2em}
+@media(max-width:900px){
+ .header{height:82px}.nav{gap:18px;font-size:13px}
+ .hero{min-height:calc(90svh - 82px);padding-inline:6%}.hero__copy{width:68%}
+ .section-pad{padding:88px 6%}.map-panel{min-height:360px}
+ .offer-card,.offer-card--large{height:430px}
+ .footer{grid-template-columns:1fr auto;row-gap:15px}.footer .brand{grid-column:1}.footer>span{grid-column:2;grid-row:1}.footer-policy{grid-column:1/-1;justify-self:start}
+}
+@media(max-width:680px){
+ .header{height:72px}.brand__text strong{font-size:10px}.brand__text small{font-size:8px}
+ .hero{min-height:calc(88svh - 72px);padding:55px 6%;align-items:flex-end}
+ .hero__copy{width:100%;padding-bottom:12px}
+ h1{font-size:clamp(48px,13vw,70px);margin-bottom:20px}
+ .hero__lead{font-size:17px;line-height:1.55;max-width:100%}
+ .button{font-size:14px;padding:18px 21px}
+ .section-pad{padding:72px 6%}
+ .intro__content{gap:20px}.intro__content p{font-size:15px}
+ .intro h2,.section-heading h2,.how h2,.selection h2{font-size:39px}
+ .section-heading>p,.how-heading p{font-size:14px}
+ .map-panel{padding:17px 13px 13px}.map-topline,.map-legend{font-size:9px}
+ .destination-card__image{min-height:200px}.destination-card__body{padding:18px 14px}
+ .destination-card h3{font-size:27px}.destination-card p{font-size:13px}
+ .chip{font-size:12px;padding:9px 13px}
+ .tour-search{grid-template-columns:1fr;gap:25px;padding-top:72px;padding-bottom:72px}
+ .tour-search__intro h2{font-size:39px}.tour-search__intro p{font-size:15px}
+ .tour-search__widget{padding:20px 16px}.tour-search__placeholder{min-height:125px;font-size:14px}
+ .offer-grid{grid-template-columns:1fr;gap:14px}
+ .offer-card,.offer-card--large{height:390px}
+ .offer-content{left:23px;right:22px;bottom:25px}
+ .offer-content h3{font-size:36px}.offer-content p{font-size:14px}
+ .steps h3{font-size:18px}.steps p{font-size:12px}
+ .selection{grid-template-columns:1fr;gap:30px}.selection-photo{height:390px}
+ .form-intro{font-size:14px}.request-form label{font-size:12px}
+ .request-form input,.request-form select,.request-form textarea{font-size:14px}
+ .closing h2{font-size:41px}.closing>p{font-size:14px}
+ .closing__meta{font-size:9px}
+ .footer{grid-template-columns:1fr;gap:14px;align-items:start;padding:22px 6%}
+ .footer .brand,.footer>span,.footer-policy{grid-column:1;grid-row:auto;justify-self:start}
+ .footer>span{white-space:normal}.footer-credit{font-size:8px;letter-spacing:.15em}
+}
