@@ -34,6 +34,7 @@
 
   document.querySelectorAll("[data-place]").forEach(el => {
     el.addEventListener("click", () => selectDestination(el.dataset.place));
+    el.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); selectDestination(el.dataset.place); } });
   });
   document.querySelector("[data-select-destination]")?.addEventListener("click", () => {
     document.getElementById("selection")?.scrollIntoView({behavior:"smooth"});
